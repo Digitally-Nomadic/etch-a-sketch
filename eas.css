@@ -5,9 +5,12 @@
 }
 
 .secondOrder {
+    display:flex;
 
 }
 
-.firstOrder {
+.container {
+    display: flex;
+    flex-direction:column;
 
 }
