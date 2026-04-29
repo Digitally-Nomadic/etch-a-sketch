@@ -3,6 +3,7 @@
 let containerAlpha = document.querySelector('.container');
 
 let bbyDiv1 = document.createElement('div');
+bbyDiv1.classList.add('secondOrder');
 let subBbyDiv1 = [
     document.createElement('div'),
     document.creatElement('div'),
@@ -11,6 +12,7 @@ let subBbyDiv1 = [
 ];
 
 let bbyDiv2 = document.createElement('div');
+bbyDiv2.classList.add('secondOrder');
 let subBbyDiv2 = [
     document.createElement('div'),
     document.createElement('div'),
@@ -19,6 +21,7 @@ let subBbyDiv2 = [
 ];
 
 let bbyDiv3 = document.createElement('div');
+bbyDiv2.classList.add('secondOrder');
 let subBbyDiv3 = [
     document.createElement('div'),
     document.createElement('div'),
@@ -27,9 +30,11 @@ let subBbyDiv3 = [
 ];
 
 let bbyDiv4 = document.createElement('div');
+bbyDiv4.classList.add('secondOrder');
 let subBbyDiv4 = [
     document.createElement('div'),
     document.createElement('div'),
     document.createElement('div'),
     document.createElement('div')
 ];
+
