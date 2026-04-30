@@ -1,16 +1,18 @@
 .thirdOrder {
     display: inline-block;
-    width:8px;
-    height:8px; 
+    width:95px;
+    height:95px; 
+    border-color:black;
+
 }
 
 .secondOrder {
     display:flex;
-
+    
 }
 
 .container {
     display: flex;
     flex-direction:column;
-
+    align-items:center;
 }

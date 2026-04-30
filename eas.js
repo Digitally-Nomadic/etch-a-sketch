@@ -34,7 +34,7 @@ subBbyDiv2.forEach(item => {
 
 
 let bbyDiv3 = document.createElement('div');
-bbyDiv2.classList.add('secondOrder');
+bbyDiv3.classList.add('secondOrder');
 containerAlpha.appendChild(bbyDiv3);
 
 let subBbyDiv3 = [
