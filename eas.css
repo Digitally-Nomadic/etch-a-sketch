@@ -1,16 +1,28 @@
+body{
+    margin:15px;
+    padding:15px;
+}
+
 .thirdOrder {
     display: inline-block;
     width:95px;
     height:95px; 
+    border: 2px solid #B0C4DE;
 }
 
 .secondOrder {
     display:flex;
+    justify-content:center;
+    
     
 }
 
 .container {
-    display: flex;
+    display:inline-flex;
     flex-direction:column;
     align-items:center;
+    border: 4px solid #B0C4DE;
+    border-radius: 2px;
+    justify-self:center;
+    margin-left:150px;
 }
