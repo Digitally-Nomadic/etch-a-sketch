@@ -5,9 +5,9 @@ body{
 
 .thirdOrder {
     display: inline-block;
-    width:95px;
-    height:95px; 
-    border: 2px solid #B0C4DE;
+    width:35px;
+    height:35px; 
+    border: 2px solid #F5FFFA;
 }
 
 .secondOrder {
@@ -21,20 +21,20 @@ body{
     display:inline-flex;
     flex-direction:column;
     align-items:center;
-    border: 4px solid #B0C4DE;
+    border: 4px solid #000000;
     border-radius: 2px;
     justify-self:center;
     margin-left:75px;
     margin-right:75px
 }
 
-.hovProp:hover {
-    cursor:crosshair;
-    opacity:1;
+.hovProp :hover{
+    background-color:#000000;
+    opacity:.01
 }
 
 .hovProp {
-    background-color:#000000;
-    opacity:.01;
-    transition: opacity 0.3s ease-in;
+    background-color:#F5FFFA;
+    opacity:1;
+    transition: opacity 0.3s linear;
 }

@@ -1,8 +1,9 @@
 'use strict'
 
 let containerAlpha = document.querySelector('.container');
+containerAlpha.addEventListener
 
-
+/*
 let bbyDiv1 = document.createElement('div');
 bbyDiv1.classList.add('secondOrder');
 containerAlpha.appendChild(bbyDiv1);
@@ -63,4 +64,34 @@ subBbyDiv4.forEach(item =>{
     item.classList.add('thirdOrder', 'hovProp');
     bbyDiv4.appendChild(item);
 });
+*/
+
+/*    for (let j = 0; j < 16; ++j) {
+        let bbyDiv = document.createElement('div');
+        bbyDiv.classList.add('secondOrder');
+        containerAlpha.appendChild(bbyDiv);
+            for (let k = 0; k < 16; ++k) {
+                let subBbyDiv = document.createElement('div');
+                subBbyDiv.classList.add('thirdOrder', 'hovProp');
+                //subBbyDiv.addEventListener('mouseover',)
+                bbyDiv.appendChild(subBbyDiv);
+            }
+    }
+*/
+
+function gridTemplate(square) {
+    for (let j = 0; j < square; ++j) {
+        let bbyDiv = document.createElement('div');
+        bbyDiv.classList.add('secondOrder');
+        containerAlpha.appendChild(bbyDiv);
+            for (let k = 0; k < square; ++k) {
+                let subBbyDiv = document.createElement('div');
+                subBbyDiv.classList.add('thirdOrder', 'hovProp');
+                //subBbyDiv.AddEventListener('mouseover',)
+                bbyDiv.appendChild(subBbyDiv);
+            }
+    }
+}
+
+gridTemplate(16);
 
