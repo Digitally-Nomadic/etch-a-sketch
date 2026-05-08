@@ -10,28 +10,25 @@ function gridTemplate(square) {
             for (let k = 0; k < square; ++k) {
                 let subBbyDiv = document.createElement('div');
                 subBbyDiv.classList.add('thirdOrder', 'hovProp');
+                
+                let squareCount = 0;
                 subBbyDiv.addEventListener('mouseover', () => {
-                let nuSquare = rgbaMatrix();
-                subBbyDiv.style.backgroundColor = nuSquare;
+                    if (squareCount < 10) squareCount++
+                subBbyDiv.style.backgroundColor = rgbaMatrix(squareCount);
               })
-                bbyDiv.appendChild(subBbyDiv);
-            }
+             bbyDiv.appendChild(subBbyDiv);
+        }
     }
 }
 
-gridTemplate(16);
+function rgbaMatrix(count) {
 
-let counter = 0
-
-function rgbaMatrix() {
-
-    if (counter < 10) counter++;
-
-    const a = counter / 10;
+    const a = count / 10;
     const r = Math.floor(Math.random() * 256);
     const g = Math.floor(Math.random() * 256);
     const b = Math.floor(Math.random() * 256);
-    
 
-    return `rgba(${r},${g},${b},${a})`
+    return `rgba(${r},${g},${b},${a})`;
 }
+
+gridTemplate(16);
