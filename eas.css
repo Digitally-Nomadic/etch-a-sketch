@@ -1,12 +1,9 @@
 body{
     padding:25px;
-
 }
 
 .thirdOrder {
-    display: inline-block;
-    width:35px;
-    height:35px; 
+    display: inline-block; 
     border: 2px solid #F5FFFA;
 }
 
@@ -30,11 +27,19 @@ body{
 
 .hovProp :hover{
     background-color:#000000;
-    opacity:.01
+   
 }
 
 .hovProp {
     background-color:#F5FFFA;
-    opacity:1;
-    transition: opacity 0.3s linear;
+
+}
+
+.cleanSlateBttn {
+    border-radius:4px;
+    margin:25px 75px;
+    padding: 10px 20px;
+    background-color:#D2B48C;
+    color:#000000;
+    display: inline-block;
 }
